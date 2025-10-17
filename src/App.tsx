@@ -5,9 +5,9 @@ ZoomMtg.preLoadWasm();
 ZoomMtg.prepareWebSDK();
 
 function App() {
-  const authEndpoint = ""; // http://localhost:4000
-  const meetingNumber = "";
-  const passWord = "";
+  const authEndpoint = "http://localhost:4000"; // 
+  const meetingNumber = "78290582712";
+  const passWord = "8A1G31";
   const role = 0;
   const userName = "React";
   const userEmail = "";
